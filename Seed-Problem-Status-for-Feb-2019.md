@@ -19,8 +19,8 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |  4550_MiceProtein  |  20 |   |
 |  49_facebook  |  0 | https://github.com/usc-isi-i2/dsbox-ta2/issues/235 |
 |  534_cps_85_wages  |  13 |   |
-|  56_sunspots  |  0 |   |
-|  56_sunspots_monthly  |  0 |   |
+|  56_sunspots  |  0 | This one had a weird dataset format. Did we ever get it to work? |
+|  56_sunspots_monthly  |  0 | Missing training datasetDoc file  |
 |  57_hypothyroid  |  17 |   |
 |  59_umls  |  0 |   |
 |  60_jester  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 https://gitlab.datadrivendiscovery.org/dhartnett/psl/issues/5 |
