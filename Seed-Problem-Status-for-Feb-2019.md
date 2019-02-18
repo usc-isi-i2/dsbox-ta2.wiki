@@ -1,0 +1,53 @@
+Below is the number of successful runs for each seed problem. The run outputs are here: dsbox01:/nas/home/kyao/dsbox/run-2019/docker_2019_02_17b
+
+|  Problem  | Successful runs | Comment |
+|-----------|----------------:|---------|
+|  1491_one_hundred_plants_margin  |  17 |   |
+|  1491_one_hundred_plants_margin_clust  |  0 |   |
+|  1567_poker_hand  |  0 |   |
+|  185_baseball  |  18 |   |
+|  196_autoMpg  |  11 |   |
+|  22_handgeometry  |  0 |   |
+|  26_radon_seed  |  10 |   |
+|  27_wordLevels  |  23 |   |
+|  299_libras_move  |  11 |   |
+|  30_personae  |  47 |   |
+|  313_spectrometer  |  14 |   |
+|  31_urbansound  |  0 |   |
+|  32_wikiqa  |  11 |   |
+|  38_sick  |  29 |   |
+|  4550_MiceProtein  |  20 |   |
+|  49_facebook  |  0 |   |
+|  534_cps_85_wages  |  13 |   |
+|  56_sunspots  |  0 |   |
+|  56_sunspots_monthly  |  0 |   |
+|  57_hypothyroid  |  17 |   |
+|  59_umls  |  0 |   |
+|  60_jester  |  0 |   |
+|  66_chlorineConcentration  |  0 |   |
+|  6_70_com_amazon  |  1 |   |
+|  6_86_com_DBLP  |  1 |   |
+|  DS01876  |  0 |   |
+|  LL0_1100_popularkids  |  24 |   |
+|  LL0_186_braziltourism  |  18 |   |
+|  LL0_207_autoPrice  |  18 |   |
+|  LL0_acled  |  17 |   |
+|  LL0_acled_reduced  |  9 |   |
+|  LL1_336_MS_Geolife_transport_mode_prediction  |  0 |   |
+|  LL1_336_MS_Geolife_transport_mode_prediction_separate_lat_lon  |  0 |   |
+|  LL1_3476_HMDB_actio_recognition  |  0 |   |
+|  LL1_726_TIDY_GPS_carpool_bus_service_rating_prediction  |  0 |   |
+|  LL1_736_stock_market  |  1 |   |
+|  LL1_crime_chicago  |  0 |   |
+|  LL1_EDGELIST_net_nomination_seed  |  1 |   |
+|  LL1_net_nomination_seed  |  1 |   |
+|  LL1_penn_fudan_pedestrian  |  0 |   |
+|  uu1_datasmash  |  0 |   |
+|  uu2_gp_hyperparameter_estimation  |  0 |   |
+|  uu2_gp_hyperparameter_estimation_v2  |  0 |   |
+|  uu3_world_development_indicators  |  3 |   |
+|  uu4_SPECT  |  10 |   |
+|  uu5_heartstatlog  |  18 |   |
+
+
+
