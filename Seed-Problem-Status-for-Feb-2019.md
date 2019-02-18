@@ -1,13 +1,13 @@
-Below is the number of successful runs for each seed problem. The run outputs are here: dsbox01:/nas/home/kyao/dsbox/run-2019/docker_2019_02_17b
+Below is the number of successful runs for each seed problem with a 30 minute time limit. The run outputs are here: dsbox01:/nas/home/kyao/dsbox/run-2019/docker_2019_02_17b
 
 |  Problem  | Successful runs | Comment |
 |-----------|----------------:|---------|
 |  1491_one_hundred_plants_margin  |  17 |   |
-|  1491_one_hundred_plants_margin_clust  |  0 |   |
+|  1491_one_hundred_plants_margin_clust  |  0 | https://github.com/usc-isi-i2/dsbox-ta2/issues/234 |
 |  1567_poker_hand  |  0 |   |
 |  185_baseball  |  18 |   |
 |  196_autoMpg  |  11 |   |
-|  22_handgeometry  |  0 |   |
+|  22_handgeometry  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/8 |
 |  26_radon_seed  |  10 |   |
 |  27_wordLevels  |  23 |   |
 |  299_libras_move  |  11 |   |
@@ -33,10 +33,10 @@ Below is the number of successful runs for each seed problem. The run outputs ar
 |  LL0_207_autoPrice  |  18 |   |
 |  LL0_acled  |  17 |   |
 |  LL0_acled_reduced  |  9 |   |
-|  LL1_336_MS_Geolife_transport_mode_prediction  |  0 |   |
-|  LL1_336_MS_Geolife_transport_mode_prediction_separate_lat_lon  |  0 |   |
+|  LL1_336_MS_Geolife_...  |  0 |   |
+|  LL1_336_MS_Geolife_...separate_lat_lon  |  0 |   |
 |  LL1_3476_HMDB_actio_recognition  |  0 |   |
-|  LL1_726_TIDY_GPS_carpool_bus_service_rating_prediction  |  0 |   |
+|  LL1_726_TIDY_GPS_carpool_bus...  |  0 |   |
 |  LL1_736_stock_market  |  1 |   |
 |  LL1_crime_chicago  |  0 |   |
 |  LL1_EDGELIST_net_nomination_seed  |  1 |   |
