@@ -4,7 +4,7 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |-----------|----------------:|---------|
 |  1491_one_hundred_plants_margin  |  17 |   |
 |  1491_one_hundred_plants_margin_clust  |  0 | https://github.com/usc-isi-i2/dsbox-ta2/issues/234 |
-|  1567_poker_hand  |  0 |   |
+|  1567_poker_hand  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 |
 |  185_baseball  |  18 |   |
 |  196_autoMpg  |  11 |   |
 |  22_handgeometry  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/8 |
@@ -23,7 +23,7 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |  56_sunspots_monthly  |  0 |   |
 |  57_hypothyroid  |  17 |   |
 |  59_umls  |  0 |   |
-|  60_jester  |  0 |   |
+|  60_jester  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 |
 |  66_chlorineConcentration  |  0 |   |
 |  6_70_com_amazon  |  1 |   |
 |  6_86_com_DBLP  |  1 |   |
@@ -33,8 +33,8 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |  LL0_207_autoPrice  |  18 |   |
 |  LL0_acled  |  17 |   |
 |  LL0_acled_reduced  |  9 |   |
-|  LL1_336_MS_Geolife_...  |  0 |   |
-|  LL1_336_MS_Geolife_...separate_lat_lon  |  0 |   |
+|  LL1_336_MS_Geolife_...  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 |
+|  LL1_336_MS_Geolife_...separate_lat_lon  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 |
 |  LL1_3476_HMDB_actio_recognition  |  0 |   |
 |  LL1_726_TIDY_GPS_carpool_bus...  |  0 |   |
 |  LL1_736_stock_market  |  1 |   |
