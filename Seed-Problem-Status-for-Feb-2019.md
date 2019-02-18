@@ -23,7 +23,7 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |  56_sunspots_monthly  |  0 |   |
 |  57_hypothyroid  |  17 |   |
 |  59_umls  |  0 |   |
-|  60_jester  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 |
+|  60_jester  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 https://gitlab.datadrivendiscovery.org/dhartnett/psl/issues/5 |
 |  66_chlorineConcentration  |  0 |   |
 |  6_70_com_amazon  |  1 |   |
 |  6_86_com_DBLP  |  1 |   |
