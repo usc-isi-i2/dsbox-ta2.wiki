@@ -27,7 +27,7 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |  66_chlorineConcentration  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/10 |
 |  6_70_com_amazon  |  1 |   |
 |  6_86_com_DBLP  |  1 |   |
-|  DS01876  |  0 |   |
+|  DS01876  |  0 | https://github.com/usc-isi-i2/dsbox-ta2/issues/235 And, maybe a bug in SRI's vertex nomination as well  |
 |  LL0_1100_popularkids  |  24 |   |
 |  LL0_186_braziltourism  |  18 |   |
 |  LL0_207_autoPrice  |  18 |   |
