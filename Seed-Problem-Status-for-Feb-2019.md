@@ -36,12 +36,12 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |  LL1_336_MS_Geolife_...  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 |
 |  LL1_336_MS_Geolife_...separate_lat_lon  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 |
 |  LL1_3476_HMDB_actio_recognition  |  0 | https://github.com/usc-isi-i2/dsbox-ta2/issues/236 |
-|  LL1_726_TIDY_GPS_carpool_bus...  |  0 |   |
+|  LL1_726_TIDY_GPS_carpool_bus...  |  0 | Common primitive denormalize is failing.  |
 |  LL1_736_stock_market  |  1 |   |
-|  LL1_crime_chicago  |  0 |   |
+|  LL1_crime_chicago  |  0 | https://github.com/usc-isi-i2/dsbox-ta2/issues/237 |
 |  LL1_EDGELIST_net_nomination_seed  |  1 |   |
 |  LL1_net_nomination_seed  |  1 |   |
-|  LL1_penn_fudan_pedestrian  |  0 |   |
+|  LL1_penn_fudan_pedestrian  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/8 |
 |  uu1_datasmash  |  0 |   |
 |  uu2_gp_hyperparameter_estimation  |  0 |   |
 |  uu2_gp_hyperparameter_estimation_v2  |  0 |   |
