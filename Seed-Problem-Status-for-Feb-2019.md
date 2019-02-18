@@ -17,7 +17,7 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |  32_wikiqa  |  11 |   |
 |  38_sick  |  29 |   |
 |  4550_MiceProtein  |  20 |   |
-|  49_facebook  |  0 |   |
+|  49_facebook  |  0 | https://github.com/usc-isi-i2/dsbox-ta2/issues/235 |
 |  534_cps_85_wages  |  13 |   |
 |  56_sunspots  |  0 |   |
 |  56_sunspots_monthly  |  0 |   |
