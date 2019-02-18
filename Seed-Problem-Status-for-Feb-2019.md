@@ -42,7 +42,7 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |  LL1_EDGELIST_net_nomination_seed  |  1 |   |
 |  LL1_net_nomination_seed  |  1 |   |
 |  LL1_penn_fudan_pedestrian  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/8 |
-|  uu1_datasmash  |  0 |   |
+|  uu1_datasmash  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/10 |
 |  uu2_gp_hyperparameter_estimation  |  0 |   |
 |  uu2_gp_hyperparameter_estimation_v2  |  0 |   |
 |  uu3_world_development_indicators  |  3 |   |
