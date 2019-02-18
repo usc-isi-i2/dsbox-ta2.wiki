@@ -13,7 +13,7 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |  299_libras_move  |  11 |   |
 |  30_personae  |  47 |   |
 |  313_spectrometer  |  14 |   |
-|  31_urbansound  |  0 |   |
+|  31_urbansound  |  0 | Ran out of time. https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 |
 |  32_wikiqa  |  11 |   |
 |  38_sick  |  29 |   |
 |  4550_MiceProtein  |  20 |   |
