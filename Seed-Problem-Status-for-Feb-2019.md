@@ -1,6 +1,6 @@
 Below is the number of successful runs for each seed problem with a 30 minute time limit. The run outputs are here: dsbox01:/nas/home/kyao/dsbox/run-2019/docker_2019_02_17b
 
-|  Problem  | Successful runs | Comment |
+|  Problem  | Successful pipelines | Comment |
 |-----------|----------------:|---------|
 |  1491_one_hundred_plants_margin  |  17 |   |
 |  1491_one_hundred_plants_margin_clust  |  0 | https://github.com/usc-isi-i2/dsbox-ta2/issues/234 |
