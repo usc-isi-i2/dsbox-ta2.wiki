@@ -7,7 +7,7 @@ Below is the number of successful runs for each seed problem with a 30 minute ti
 |  1567_poker_hand  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/9 |
 |  185_baseball  |  18 |   |
 |  196_autoMpg  |  11 |   |
-|  22_handgeometry  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/8 |
+|  22_handgeometry  |  0 | https://github.com/usc-isi-i2/dsbox-featurizer/issues/8 https://gitlab.com/datadrivendiscovery/sklearn-wrap/issues/154 |
 |  26_radon_seed  |  10 |   |
 |  27_wordLevels  |  23 |   |
 |  299_libras_move  |  11 |   |
